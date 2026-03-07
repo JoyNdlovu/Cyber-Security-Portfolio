@@ -1,0 +1,17 @@
+Practical Task 1:
+
+Q1: 
+-The risk individuals get into when their emails and passwords are exposed online is getting hacked by people who can get access to their personal details like      financial exposure, social media and other private accounts.
+
+-They also get the risk of being target for cyber attacks online by multiple people like identity thefts, phishing emails sent to you to try and trick you further.   It's  also unsafe as people can use your emails to further do crimes like fraud, taking out loans using your details, scamming friends and family by pretending to be   you and  get sent money directly to the scammers. 
+
+-Another risk is safety of the individual is compromised as other people can pretend to be you online and scam strangers by using your personal details as it sounds   legit and when the strangers get scammed they won't go for the attacker instead you will be the target of cybercrime by random people and getting arrested for  identity  fraud, by being wrongly convicted. 
+
+Q2: 
+- Actions you can take to protect yourself from data breaches is by going to the website called "Have i been pwned" which can tell you if your've been breached or not   and they recommend actions you can take to protect your data like changing your password on every account you have used.
+
+- Enable a 2-factor Authentication which adds an extra layer to your security and you can use 1password where they generate strong passwords for you to help secure     your data across your online accounts. 
+
+
+
+  
