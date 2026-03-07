@@ -1,0 +1,25 @@
+Practical task 2
+
+Question 1: 
+-Spelling mistakes on the From text: "fruad" and "servces".
+-The bank name not being mentioned is also a sign of the email not being legit.
+-Also urgency being used to trick people into panicking which can lead them to giving out the personal details.
+
+Question 2: Yes, by downloading infected files via email attachement which can run once the target has clicked on the email giving the cyber attackers access to your account. 
+
+Question 3: Phishing is where victims are persuaded by an email pretending to be a legit company or bank to scam people to give out their bank details or personal information. Social engineering is when the victim is manipulated through the use of emotions through fear, urgency, excitement and sometimes the hacker can sound helpful as they address a false issue to obtain your information as they buy your trust. For example, getting pop-ups on your laptop that it has been infected and then as you panic, you end up calling the number shown on the pop-up which is the scammmer's number, as you in contant, the scammer requires your details as they sound helpful, you might be tricked to end up giving them your details. 
+
+To avoid malware infection is by always verifying if the email is legit or not, by contacting the company itself on their website. Avoid opening up links that comes from banks rather go straight to their website to inquire about the email you have received from them and hear if it is legit or not. Another method you can use is by enabling multi factor authentication to give you a second layer of security and a strong defence password to make it hard for hackers to go through your data. You can install a reputable antivirus application tool to help you detect any data breaching from your laptop. 
+
+
+
+
+
+
+
+
+
+
+
+
+
