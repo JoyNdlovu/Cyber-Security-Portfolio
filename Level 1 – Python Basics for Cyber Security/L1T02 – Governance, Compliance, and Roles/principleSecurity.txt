@@ -1,0 +1,11 @@
+practical task 1
+
+principle 1: Install an anti virus program, set up a multi factor authentication which adds up a layer of security  and also set up a strong password which are all actions that can protect you from cyber security.
+
+principle 2: Employees should not click any email or links that pop up on the computer without verifying first if it is legit or not.
+
+principle 3: Employees should not be allowed to use restricted files outside of work to limit cyber attack exposure which can ruin the whole company and if they do, only if they meet the standard security in their computers can they be allowed.
+
+principle 4: Every employees computer should have a Remote monitoring and management (RMM) tool to keep track of any malicious cyber attacks when the IT Technician is not close by, which helps to limit  data being breached by that time until you get back to the office so the IT Technician can take a look at it.
+
+principle 5: Employees should be confident to tell the employer about any data breached that have happened to reduce any damage done to the company before it is too late instead of keeping quite, scared that the can get fired that they will rather hide it from anyone. Which can be bad for the company as it will cause attackers access to private information of clients, and can compromise safety of clients personal data being exposed online.
