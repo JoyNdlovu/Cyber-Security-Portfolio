@@ -1,0 +1,87 @@
+Practical Task 1: 
+Question 1
+ 
+Start
+Set largest to 0
+print "enter positive number or enter 0 to stop" 
+Read numbers 
+
+While numbers is Not 0 Do
+If numbers > largest Then
+Set largest to numbers
+End If
+
+print "Enter another number or enter 0 to stop"
+Read numbers
+End While 
+
+print "The largest number is: + largest
+ Stop
+ 
+Question 2
+
+print "Enter user name: "
+Read user name
+Set user name as first_name
+print "first_name" + "Hello, World"
+
+Question 3
+
+Start
+Set sum to 0
+Set count to 0
+
+While true:
+print "Enter integer numbers or finish when you are done"
+Read user input
+if input is == "finish"
+break
+else
+convert input to integer variable data type
+sum = sum + integer
+count = count + 1
+
+if count is == 0
+print "No numbers entered"
+else
+average = sum/count
+print "The arithmetic average is: + average"
+End
+
+Question 4
+
+Start
+Create a list "Grocery list"
+print "enter items or finish when done"
+Read items
+if items is not "finish" Then
+Add items to Grocery List
+End If
+until items is == finish
+
+Sort items in alphabetically order
+
+print "Items left to buy: "
+for Each items in Grocery List Do
+print "items"
+End For
+End
+
+Question 5 
+
+Start
+print "Enter X: "
+Read X
+print "Enter Y: "
+Read Y
+
+S = X+Y
+A = S/2
+P = X*Y
+
+print "S"
+print "A"
+print "P"
+
+Stop
+
