@@ -2,7 +2,7 @@
 
 import math
 
-# user dislpay 
+# user display 
 print("Investment - to calculate the amount of interest you'll earn on your investment.")
 print("Bond - to calculate the amount you'll have to pay on a home loan.")
 print(" ")
@@ -36,7 +36,7 @@ if user_input == "investment":
 #if user selects bond,
 elif user_input == "bond": 
     value = float(input("Enter your present value: R"))
-    interest_rate = int(input("Enter your interest rate (Enter number only): "))
+    interest_rate = int(input("Enter your interest rate (Enter number only): ")) #To calculate annual rate divide by 100 then divide by 12 months. 
     months = float(input("Number of months planning to repay: "))
 
     repayment = (((interest_rate/100)/12)*value)/(1-(1+((interest_rate/100)/12))**(-months)) #bond repayment formula
@@ -45,6 +45,8 @@ elif user_input == "bond":
 #if user enters wrong information, an error will pop up.
 else:
     print("Error!!")
+
+
     
    
 
