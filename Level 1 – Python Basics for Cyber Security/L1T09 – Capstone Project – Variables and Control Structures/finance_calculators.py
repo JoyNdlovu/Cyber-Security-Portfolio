@@ -14,7 +14,7 @@ user_input = user_input.lower()
 # if-statement for investment
 if user_input == "investment":
     amount = float(input("how much are you depositing: R"))
-    interest_rate = float(input("Enter your interest rate (Enter number only): "))
+    interest_rate = float(input("Enter your interest rate (Enter number only): "))/100
     years = float(input("Number of years to invest: "))
     print(" ")
     interest = input("Choose between ''simple'' or ''compound'' interest: ")
@@ -36,7 +36,7 @@ elif user_input == "bond":
     interest_rate = float(input("Enter your interest rate (Enter number only): "))
     months = float(input("Number of months planning to repay: "))
 
-    repayment = (interest_rate*value)/(1-(1+interest_rate)**(-months)) #bond repayment formula
+    repayment = (((interest_rate/100)/12)*value)/(1-(1+((interest_rate/100)/12))**(-months)) #bond repayment formula
     print(f"Your monthly repayment will be: R{repayment:.2f}")
 
 #if user enters wrong information, an error will pop up.
