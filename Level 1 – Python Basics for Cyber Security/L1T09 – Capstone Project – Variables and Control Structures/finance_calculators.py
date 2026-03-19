@@ -14,7 +14,7 @@ user_input = user_input.lower()
 # if-statement for investment
 if user_input == "investment":
     amount = float(input("how much are you depositing: R"))
-    interest_rate = float(input("Enter your interest rate (Enter number only): "))/100
+    interest_rate = int(input("Enter your interest rate (Enter number only): "))/100
     years = float(input("Number of years to invest: "))
     print(" ")
     interest = input("Choose between ''simple'' or ''compound'' interest: ")
@@ -26,14 +26,17 @@ if user_input == "investment":
         print(f"Your {interest} interest investment in {years:.0f} years will be: R{simple_interest:.2f}")
 
 #if user choose compound interest.
-    if interest == "compound":
+    elif interest == "compound":
         compound_interest = amount*math.pow((1+interest_rate), years) # compound-interest formula
         print(f"Your {interest} interest investment in {years:.0f} years will be: R{compound_interest:.2f}")
+
+    else:
+        print("Error: Please enter ''simple'' OR ''compound''.")
 
 #if user selects bond,
 elif user_input == "bond": 
     value = float(input("Enter your present value: R"))
-    interest_rate = float(input("Enter your interest rate (Enter number only): "))
+    interest_rate = int(input("Enter your interest rate (Enter number only): "))
     months = float(input("Number of months planning to repay: "))
 
     repayment = (((interest_rate/100)/12)*value)/(1-(1+((interest_rate/100)/12))**(-months)) #bond repayment formula
