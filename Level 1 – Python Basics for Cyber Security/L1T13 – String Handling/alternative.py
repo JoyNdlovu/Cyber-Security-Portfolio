@@ -1,31 +1,26 @@
-# Task 1 
+# Task 1
 
-user_input = input("Enter a string: ")
-final_string = ""
+# User input
+text = input("Enter a string/text: ")
+alternate_chars = ""
 
-for i in range(len(user_input)): 
-    # check if word index is even
-
+for i in range(len(text)):
     if i % 2 == 0:
-        final_string += user_input[i].upper()
-    
+        alternate_chars += text[i].upper()   # even index in uppercase
     else:
-        final_string += user_input[i].lower()
+        alternate_chars += text[i].lower()   # odd index in lowercase
 
-print(final_string)
+print(alternate_chars)
 
+words = text.split()   # split into words
+alt_words = []
 
-# use split method on original to list of words.
-words = user_input.split()
-new_words_list = []
-
-for i in range(len(words)): 
-    if i % 2 == 0: 
-        new_words_list.append(words[i].upper())
+for i in range(len(words)):
+    if i % 2 == 0:
+        alt_words.append(words[i].lower())   # even index in lowercase
     else:
-        new_words_list.append(words[i].upper())
+        alt_words.append(words[i].upper())   # odd index in uppercase
 
-# Join words back into a sentence
-final_words_strings = "".join(new_words_list)
+# joining words back into sentence
+print(" ".join(alt_words))
 
-print(f"Alternating words: {final_words_strings}")
