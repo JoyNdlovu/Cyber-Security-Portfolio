@@ -1,21 +1,15 @@
 """
-This is a module docstring. A module docstring is used to provide a
-clear and concise description of the module's purpose, functionality,
-and usage.
+This module is for managing users and tasks.
 
-● Use the following username and password to access the admin rights 
+It allows the user to:
 
-    username: admin
-    password: password
-
-● Ensure you open the whole folder for this task in VS Code otherwise
-the program will look in your root directory for the text files.
-
-NOTE: After refactoring this module, refactor this docstring to properly
-      reflect the purpose of this module.
-
-NOTE: After refactoring this module, refactor all comments to properly
-      reflect the purpose of the code they describe.
+* register a new user
+* add a task
+* view all tasks
+* view their own tasks
+* edit or complete tasks
+* generate reports
+* display statistics
 
 """
 
