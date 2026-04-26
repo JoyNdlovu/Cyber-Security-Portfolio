@@ -9,7 +9,7 @@
 class Email():
 # A class for creating email objects.
     def __init__(self, email_address, Subject_line, email_content):
-        """ A constructor for setting up the email details."""
+    # A constructor for setting up the email details.
         # Instance variables for each email.
         self.email_address = email_address
         self.Subject_line = Subject_line
@@ -18,7 +18,7 @@ class Email():
 
     # A Mark_as_read() method to change the 'has_been_read'
     def mark_as_read(self):
-        """ A function for marking an email as read."""
+    # A function for marking an email as read.
         # Instance variable for a specific object from False to True.
         self.has_been_read = True
 
@@ -28,7 +28,7 @@ inbox = []
 
 # --- Functions --- #
 def populate_inbox():
-    """ A function for creating sample emails and add them to the inbox."""
+# A function for creating sample emails and adding them to the inbox.
 
     email_1 = Email(
         "Welcome@HyperionDev.com",
@@ -54,7 +54,7 @@ def populate_inbox():
     inbox.append(email_3)
 
 def list_emails():
-    """A function for listing all email subject lines with index numbers."""
+# A function for listing all email subject lines with index numbers.
     if len(inbox) == 0:
         print("\nYour inbox is empty.\n")
     else:
@@ -66,7 +66,7 @@ def list_emails():
             print()
 
 def read_email(index):
-    """ A function for displaying a selected email and marking it as read."""
+# A function for displaying a selected email and marking it as read.
     # Check if index is valid
     if 0 <= index < len(inbox):
         email = inbox[index]
@@ -84,7 +84,7 @@ def read_email(index):
         print("\nInvalid Email Index.\n")
 
 def view_unread_emails():
-    """ A function for displaying an unread email subject lines only. """
+# A function for displaying an unread email subject lines only. """
     unread_found = False
     print("\nUnread Emails: ")
     for index, email in enumerate(inbox):
