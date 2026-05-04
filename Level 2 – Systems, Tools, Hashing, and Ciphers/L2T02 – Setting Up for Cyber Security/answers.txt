@@ -1,0 +1,21 @@
+Level 2, Task 2
+
+1. Protocol - means the set of rules used to govern the system on how 
+it should operate or perfom.
+
+2. It is built on top of "TCP" (Transmission Control Protocol) protocol.
+
+3. It will be 200s status code.
+
+4. A stateless protocol - means that every HTTP request the server receives 
+is independent and does not relate to request that come prior to it.
+
+5. It is HTTPS (Hypertext Transfer Protocol Secure)
+
+6. If there is a key mismatch the server sends a warning to the client
+stating "Remote host identification has changed to prevent further 
+attacks from the "Man-in-the-Middle"
+
+7. B and C
+
+8. 403 Forbidden. 
