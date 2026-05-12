@@ -1,0 +1,44 @@
+Level 2, Task 6
+
+1. Wed 3.0 is the next generation of the internet, focusing on a decentralize,
+user-owned, and intelligent web. It aims to move towards the read/write/own 
+paradigm, where data creators own and control their own data and have a greater 
+say in how it is used and managed.
+
+. The difference is that web 3.0 is a "read-write-own",blockchain-driven,
+ user ownership of data,decentralized via apps(dApps). 
+It is fully owned by user which aims to become more secure and personalized.
+ 
+2. Difference between:
+
+2.1 Front end of the web application.
+.Users can see and interact with the browser where the user interface appears 
+also known as the Presentation layer.
+.It uses three components: HTML(for content structure), CSS(for visual styling),
+and JavaScript(for interactivity).
+.Requires a good understanding of HTML,CSS,JavaScript (for example, AngularJs)
+.Must have a creative mindset and an eye for design, when dealing with presentation
+of the website you build.
+
+2.2 Back-end .
+.Users do not see this part, it is on the server side which is responsible for storing 
+and fetching user data also know as data access layer.
+.It uses languages like Python,PHP,or Ruby which are often used to build content management
+system and large, complex web applications.
+.They deal with more logic than creativity, which requires good knowledge of frameworks, software
+architecture, databases and servers. 
+
+3. .The URL acts as a address locator or communicator where you can type what you are looking for in the browser 
+to a DNS(Domain Name System) server to find specific IP address of the web server
+ and it acts as a human-readable address that points to a specific location on the internet.
+.The internet is a global network of interconnected computers/servers linked by copper
+wires, fiber optics and satelites signal that connects computers to talk to one another,and
+when you press "Enter" it sends a request to the web server through the browser that uses the network, 
+which is specifically designed to store and share information.
+. The website is like rooms where each room has specific information that you can ask for,
+this information is written in specialized computer language like HTML and JavaScript.
+. Then the browser acts as a translator where it takes the raw code and turn it into visual 
+interface with words, graphics, and videos that can actually be understood and interact with.
+. The web is like mirrors where each thought is linked somewhere like hyperlinks where you 
+can go from one place to another that is where the name "World Wide Web" came from.
+ 
