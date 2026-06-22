@@ -1,12 +1,13 @@
+# Practical Task 11
+
 import os
 import pprint
 from datetime import datetime
 
-
 def get_file_metadata(filepath):
     """
-    Takes a file path as input and returns a dictionary
-    containing that file's metadata, extracted using the os module.
+    The function takes a file path as input and returns a dictionary
+    containing the file's metadata and then extracted using the os module.
     """
     if not os.path.exists(filepath):
         return {"error": f"File '{filepath}' does not exist."}
@@ -27,13 +28,12 @@ def get_file_metadata(filepath):
     }
     return metadata
 
-
 def main():
     filepath = input("Enter the path of the file you want to analyse: ").strip().strip('"').strip("'")
     metadata = get_file_metadata(filepath)
-    print("\n--- Extracted File Metadata ---\n")
+    print("\n---------- Extracted File Metadata ----------\n")
     pprint.pprint(metadata)
-
 
 if __name__ == "__main__":
     main()
+
