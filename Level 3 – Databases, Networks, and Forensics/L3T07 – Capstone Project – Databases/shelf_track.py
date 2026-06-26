@@ -182,7 +182,10 @@ def update_book():
             print("    4. Author Country")
             print("    0. Cancel")
 
-            choice = input("\n  Enter choice: ").strip()
+            # Vallidation loop-only accept recognised options, re-prompt on invalid input.
+            valid_choices = {"0", "1", "2", "3", "4", "5"}
+            while True:
+                choice = input("\n  Enter choice: ").strip()
 
             if choice == "0":
                 print("  Update cancelled.")
